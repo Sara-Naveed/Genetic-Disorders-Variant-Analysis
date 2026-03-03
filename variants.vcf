@@ -1,0 +1,16 @@
+##fileformat=VCFv4.2
+##fileDate=20260301
+##source=ClinVar
+##reference=GRCh38/hg38
+##assembly=GRCh38
+##INFO=<ID=CLNSIG,Number=.,Type=String,Description="Clinical significance">
+##INFO=<ID=CLNDN,Number=.,Type=String,Description="ClinVar disease name">
+##INFO=<ID=CLNHGVS,Number=.,Type=String,Description="HGVS expression">
+##INFO=<ID=GENEINFO,Number=1,Type=String,Description="Gene symbol and ID">
+##INFO=<ID=VARTYPE,Number=1,Type=String,Description="Variant type">
+##INFO=<ID=ACMG,Number=.,Type=String,Description="ACMG/AMP classification criteria">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	SAMPLE
+chr11	5227002	rs334	A	T	.	PASS	CLNSIG=Pathogenic;CLNDN=Sickle_cell_anemia;CLNHGVS=NM_000518.5(HBB):c.20A>T(p.Glu7Val);GENEINFO=HBB:3043;VARTYPE=SNV_missense	GT	1/1
+chr7	117548628	rs113993960	CTT	.	.	PASS	CLNSIG=Pathogenic;CLNDN=Cystic_fibrosis;CLNHGVS=NM_000492.4(CFTR):c.1521_1523delCTT(p.Phe508del);GENEINFO=CFTR:1080;VARTYPE=deletion	GT	1/1
+chr4	3074877	rs193922876	.	<CNV>	.	PASS	CLNSIG=Pathogenic;CLNDN=Huntington_disease;CLNHGVS=GRCh38/hg38_4p16.3-q12(chr4:85624-57073230)x3;GENEINFO=HTT:3064;VARTYPE=copy_number_gain	GT	0/1
